@@ -1,0 +1,459 @@
+{
+  "exported_at": "2026-06-23T23:34:00.441642Z",
+  "summary": {
+    "name": "WahidSaeed/lingbot-map",
+    "description": "A feed-forward 3D foundation model for reconstructing scenes from streaming data",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "default_branch": "main",
+    "total_commits": 72,
+    "total_contributors": 2,
+    "top_author": "LinZhuoChen",
+    "last_commit_date": "2026-05-08"
+  },
+  "commits": [
+    {
+      "sha": "4cd9860",
+      "author": "LinZhuoChen",
+      "date": "2026-05-08",
+      "message": "Update dependencies in pyproject.toml  Removed 'torchvision' from the dependencies list."
+    },
+    {
+      "sha": "f720b42",
+      "author": "LinZhuoChen",
+      "date": "2026-04-30",
+      "message": "remove unused code"
+    },
+    {
+      "sha": "8db50df",
+      "author": "LinZhuoChen",
+      "date": "2026-04-30",
+      "message": "update demo"
+    },
+    {
+      "sha": "6e70f85",
+      "author": "LinZhuoChen",
+      "date": "2026-04-30",
+      "message": "update README"
+    },
+    {
+      "sha": "3e6df80",
+      "author": "justimyhxu",
+      "date": "2026-04-29",
+      "message": "update"
+    },
+    {
+      "sha": "6dcde3a",
+      "author": "LinZhuoChen",
+      "date": "2026-04-29",
+      "message": "Update image reference in README.md  Replaced local image with external image link in README."
+    },
+    {
+      "sha": "0f6c32a",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update README"
+    },
+    {
+      "sha": "46eb348",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "df7568f",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "fix some bug"
+    },
+    {
+      "sha": "0286d78",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "24ae7b8",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "906a796",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "3778265",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "b7ba71b",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "c98c601",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "f9c7c8e",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "25eb588",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "fd40159",
+      "author": "LinZhuoChen",
+      "date": "2026-04-28",
+      "message": "update demo"
+    },
+    {
+      "sha": "1f76533",
+      "author": "LinZhuoChen",
+      "date": "2026-04-26",
+      "message": "update todo"
+    },
+    {
+      "sha": "044f559",
+      "author": "LinZhuoChen",
+      "date": "2026-04-26",
+      "message": "update"
+    },
+    {
+      "sha": "3341b94",
+      "author": "LinZhuoChen",
+      "date": "2026-04-26",
+      "message": "speedup"
+    },
+    {
+      "sha": "ee82605",
+      "author": "LinZhuoChen",
+      "date": "2026-04-26",
+      "message": "update readme"
+    },
+    {
+      "sha": "1880692",
+      "author": "LinZhuoChen",
+      "date": "2026-04-26",
+      "message": "update readme"
+    },
+    {
+      "sha": "228f2f6",
+      "author": "LinZhuoChen",
+      "date": "2026-04-24",
+      "message": "update paper"
+    },
+    {
+      "sha": "5c906fd",
+      "author": "LinZhuoChen",
+      "date": "2026-04-24",
+      "message": "update readme"
+    },
+    {
+      "sha": "a4c8220",
+      "author": "LinZhuoChen",
+      "date": "2026-04-24",
+      "message": "update readme"
+    },
+    {
+      "sha": "beb91ee",
+      "author": "LinZhuoChen",
+      "date": "2026-04-24",
+      "message": "fix bug"
+    },
+    {
+      "sha": "59042da",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "update gct"
+    },
+    {
+      "sha": "783ea8c",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "add compile"
+    },
+    {
+      "sha": "f2d9711",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "add compile"
+    },
+    {
+      "sha": "3a37a70",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "Update README with scene examples and keyframe info  Added image links for various scenes and enhanced documentation on "
+    },
+    {
+      "sha": "c9b2a72",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "Update README with new image examples and descriptions"
+    },
+    {
+      "sha": "4aed9ef",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "Revise README with new images and scene examples  Updated images and added new scenes in the README."
+    },
+    {
+      "sha": "586cad2",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "Update README to remove outdated inference examples  Removed sections on streaming inference from images and video, and "
+    },
+    {
+      "sha": "8e9f638",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "update demo"
+    },
+    {
+      "sha": "157155d",
+      "author": "LinZhuoChen",
+      "date": "2026-04-21",
+      "message": "Update images in README with new outputs"
+    },
+    {
+      "sha": "c022648",
+      "author": "LinZhuoChen",
+      "date": "2026-04-20",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "e47d4c8",
+      "author": "LinZhuoChen",
+      "date": "2026-04-20",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "a2499b7",
+      "author": "LinZhuoChen",
+      "date": "2026-04-20",
+      "message": "Remove example images from README  Removed example images from the README."
+    },
+    {
+      "sha": "b004677",
+      "author": "LinZhuoChen",
+      "date": "2026-04-20",
+      "message": "Update README with output images for scenes  Added output point cloud images for various scenes in the README."
+    },
+    {
+      "sha": "c1784f4",
+      "author": "LinZhuoChen",
+      "date": "2026-04-20",
+      "message": "update demo"
+    },
+    {
+      "sha": "24f455b",
+      "author": "LinZhuoChen",
+      "date": "2026-04-20",
+      "message": "update readme"
+    },
+    {
+      "sha": "e119017",
+      "author": "LinZhuoChen",
+      "date": "2026-04-18",
+      "message": "update readme"
+    },
+    {
+      "sha": "53f7ef4",
+      "author": "LinZhuoChen",
+      "date": "2026-04-18",
+      "message": "update readme"
+    },
+    {
+      "sha": "739c766",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update"
+    },
+    {
+      "sha": "01c99af",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update"
+    },
+    {
+      "sha": "3d1fe1d",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update"
+    },
+    {
+      "sha": "145bfe0",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update example"
+    },
+    {
+      "sha": "ed0aee8",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update LICENSE"
+    },
+    {
+      "sha": "4009588",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update readme and demo"
+    },
+    {
+      "sha": "8dc9ba4",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update readme"
+    },
+    {
+      "sha": "5bd89bf",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update model"
+    },
+    {
+      "sha": "f307fdb",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update demp gpu usage and fix some bug"
+    },
+    {
+      "sha": "6242dc5",
+      "author": "LinZhuoChen",
+      "date": "2026-04-17",
+      "message": "update demo"
+    },
+    {
+      "sha": "c1b833a",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "update"
+    },
+    {
+      "sha": "223d71c",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "update readme"
+    },
+    {
+      "sha": "1317fbb",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "remove sky mask"
+    },
+    {
+      "sha": "c7e49e1",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "update demo"
+    },
+    {
+      "sha": "843d9ec",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "add window inference"
+    },
+    {
+      "sha": "42de2ba",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "update viser"
+    },
+    {
+      "sha": "422600c",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "rm files"
+    },
+    {
+      "sha": "e775311",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "update ack"
+    },
+    {
+      "sha": "233f255",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "cleanr files"
+    },
+    {
+      "sha": "219d9c4",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "update"
+    },
+    {
+      "sha": "752aaff",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "update"
+    },
+    {
+      "sha": "cbcd7e8",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "rm teaser.mp4"
+    },
+    {
+      "sha": "f500264",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "Update README to remove video and add link  Removed video element from README and added a link."
+    },
+    {
+      "sha": "5b6f4d3",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "update teaser.mp4"
+    },
+    {
+      "sha": "5ecd84e",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "update teaser"
+    },
+    {
+      "sha": "d8206e7",
+      "author": "justimyhxu",
+      "date": "2026-04-16",
+      "message": "update readme"
+    },
+    {
+      "sha": "1a4da81",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "update arxiv"
+    },
+    {
+      "sha": "f9b3ae4",
+      "author": "LinZhuoChen",
+      "date": "2026-04-16",
+      "message": "first commit"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "LinZhuoChen",
+      "contributions": 61
+    },
+    {
+      "login": "justimyhxu",
+      "contributions": 11
+    }
+  ]
+}

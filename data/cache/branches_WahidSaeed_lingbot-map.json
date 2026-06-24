@@ -1,0 +1,22 @@
+{
+  "timestamp": 1782308733.507951,
+  "payload": [
+    {
+      "name": "main",
+      "commit": {
+        "sha": "4cd986009b9adeded8a4e740919221940dedeffe",
+        "url": "https://api.github.com/repos/WahidSaeed/lingbot-map/commits/4cd986009b9adeded8a4e740919221940dedeffe"
+      },
+      "protected": false,
+      "protection": {
+        "enabled": false,
+        "required_status_checks": {
+          "enforcement_level": "off",
+          "contexts": [],
+          "checks": []
+        }
+      },
+      "protection_url": "https://api.github.com/repos/WahidSaeed/lingbot-map/branches/main/protection"
+    }
+  ]
+}
